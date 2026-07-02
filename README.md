@@ -20,4 +20,4 @@ https://github.com/user-attachments/assets/67e756e9-93f9-4a7a-be20-a2cc48f1e808
 1. Clone the repository  
 2. Run the Python file:
    ```bash
-   python filename.
+   python filename.py
