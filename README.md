@@ -10,8 +10,8 @@
 ## 🚀 Benefits
 - Helps beginners practice core Python concepts such as lists, functions, and randomness  
 - Encourages learning through a small, real-world project  
-- Provides quick daily motivation through generated quotes  
-
+- Provides quick daily motivation through generated quotes
+  
 ---
 
 https://github.com/user-attachments/assets/67e756e9-93f9-4a7a-be20-a2cc48f1e808
